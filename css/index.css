@@ -1,0 +1,540 @@
+
+ul{list-style: none;}
+a{text-decoration: none;}
+a:hover{
+    cursor: pointer;
+}
+:root{
+    --olive-color:#a4ce1a;
+    --bg-main-dark: #0b0e14;     
+    --bg-card-dark: #161c24;     
+    --bg-input-dark: #222b36;   
+    --text-muted-gray: #7a828a; 
+}
+
+.c-olive{color: var(--olive-color);}
+.navbar-nav .nav-link{
+    color:#fff
+}
+
+div img{
+    width: 100%;
+}
+
+/*=============     hero ===============*/
+
+.hero{
+    background-image: linear-gradient(#000000e0,#000000e0),url("../images/hero-bg.jpg"); 
+    min-height: 100vh;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+   
+}
+
+
+.hero-btn-one{
+    color: var(--olive-color);
+    border: solid 1px var(--olive-color);
+    background-color: transparent;
+    transition: all .3s;
+}
+
+.hero-btn-one:hover{
+    color:#000;
+    background-color: var(--olive-color);
+}
+
+.hero-btn-two{
+     color:#000;
+    background-color: var(--olive-color);
+    transition: all .3s;
+}
+
+.hero-btn-two:hover{
+     color: var(--olive-color);
+    border: solid 1px var(--olive-color);
+    background-color: transparent;
+}
+
+
+.image img {
+    width: 550px;
+    height: 420px;
+    border: #a4ce1a 5px solid;
+    border-radius: 20px;
+}
+
+/*=============     hero ===============*/
+
+
+
+
+/*============= heading sections ==========*/
+.gaming-title {
+    color: var(--olive-color);
+    letter-spacing: 2px; 
+    position: relative;
+    gap: 25px; }
+
+
+.gaming-title::before{
+      content: "";
+    height: 3px; 
+    width: 120px; 
+   
+    background: linear-gradient(to right, transparent, var(--olive-color));
+   
+    box-shadow: 0 0 .5px var(--olive-color);
+}
+.gaming-title::after {
+    content: "";
+    height: 3px; 
+    width: 120px; 
+    background: linear-gradient(to right, var(--olive-color), transparent);
+    box-shadow: 0 0 .5px var(--olive-color);
+}
+
+/*============= heading sections ==========*/
+
+
+/*===============  our games  =========*/
+
+
+.inner-game{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #1a1a1a;
+    max-width: 400px;
+    height: 350px;
+    border: #0e123e solid 2px;
+    border-radius: 20px;
+    text-align: center;
+    color: white;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+
+.game-image{
+    background-image: url(../images/latest-games-1.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    opacity: .7;
+    border-radius: 20px;
+    transition: all .3s ease;
+}
+
+.game-image:hover{
+    opacity: 1;
+    border: solid 2px var(--olive-color);
+    transform: scale(1.1);
+   
+}
+
+.inner-game-head{
+    position: absolute;
+    top: -25%;
+    left:0;
+    transition: top .5s ease;
+}
+
+
+.p-fix{
+    position: absolute;
+    bottom: -100%;
+    left: 2%;
+    color: #000000;
+    text-transform: uppercase;
+    font-weight: 900;
+    transition:all .5s ease ;
+    
+}
+
+.game-image:hover .p-fix{
+    bottom: 2%;
+}
+
+.game-image:hover .inner-game-head{
+    top: 5%;
+}
+/*===============  our games  =========*/
+
+
+
+/*============== products ==============*/
+
+
+.inner-product{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #1a1a1a;
+    max-width: 300px;
+    height: 300px;
+    border: #0e123e solid 2px;
+    border-radius: 10px;
+    text-align: center;
+    color: white;
+    flex-direction: column;
+}
+
+.d-icon{
+    width: 50px;
+    height: 50px;
+    background-color: #0e123e;
+    border: solid 1px #0e123e;
+    border-radius: 5px;
+    padding: 10px 0;
+    transition: all .3s ease-in-out;
+}
+
+.inner-product:hover {
+    border: #a4ce1a solid 2px;
+    
+}
+
+.inner-product:hover .d-icon {
+background-color: #a4ce1a;
+}
+
+.product-image{
+    background-image: url(../images/what-we-do-1.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.product-image2{
+    background-image: url(../images/what-we-do-2.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.Shadow{
+background: linear-gradient(to right, transparent, var(--olive-color) 50%, transparent);
+width:50%;
+height:.3rem;
+margin:2rem auto;
+box-shadow:0 0 8px var(--olive-color);
+}
+
+
+
+
+/*==============  products ============*/
+
+
+/*===============  contact ===========*/
+
+
+
+
+.contact-section {
+    background-color: var(--bg-main-dark);
+   
+}
+
+
+.contact-card {
+    background-color: var(--bg-card-dark);
+    border-radius: 16px;
+    border: 1px solid rgba(255, 255, 255, 0.03);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+}
+
+
+.icon-box {
+    background-color: var(--olive-color);
+    color: #000000;
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    font-size: 1.25rem;
+    flex-shrink: 0; 
+}
+
+.community-card {
+    background-color: var(--olive-color);
+    border-radius: 16px;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.community-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(162, 255, 10, 0.3);
+}
+
+.form-container {
+    background-color: var(--bg-card-dark);
+    border-radius: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.03);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.custom-label {
+    color: var(--text-muted-gray);
+    font-size: 0.85rem;
+    font-weight: 500;
+    margin-bottom: 0.5rem;
+}
+
+
+.custom-input {
+    background-color: var(--bg-input-dark) ;
+    border: 1px solid rgba(255, 255, 255, 0.05) ;
+    color: #ffffff ;
+    border-radius: 10px;
+    padding: 0.75rem 1rem;
+    font-size: 0.95rem;
+    transition: all 0.2s ease-in-out;
+}
+
+
+.custom-input::placeholder {
+    color: rgba(255, 255, 255, 0.25) ;
+}
+
+
+.custom-input:focus {
+    border-color: var(--color-lime) ;
+    box-shadow: 0 0 0 4px rgba(162, 255, 10, 0.15) ;
+    outline: none;
+}
+
+
+
+.custom-checkbox-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.custom-checkbox {
+    background-color: var(--bg-input-dark) ;
+    border: 1px solid rgba(255, 255, 255, 0.1) ;
+    cursor: pointer;
+    width: 1.1rem;
+    height: 1.1rem;
+    margin-top: 0 ;
+}
+
+.custom-checkbox:checked {
+    background-color: var(--color-lime) ;
+    border-color: var(--color-lime) ;
+   
+}
+
+.custom-checkbox:focus {
+    box-shadow: 0 0 0 4px rgba(162, 255, 10, 0.1) ;
+
+}
+
+
+/*===============  contact ===========*/
+
+
+
+
+
+/* ===============   animation ==================*/
+
+.marquee-section{
+    background-image: radial-gradient(ellipse at center, var(--olive-color) 0%, #000000 50%);
+    min-height: 100vh;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+
+.marquee-wrapper {
+    overflow: hidden;
+    width: 100%;
+    position: relative;
+    display: flex;
+}
+
+.marquee-track {
+    display: flex;
+    gap: 1.5rem; 
+    width: max-content; 
+    white-space: nowrap;
+}
+.logo-item {
+    background-color: #161b22;
+    border: 2px solid #212631;
+    border-radius: 20px; 
+    padding: .2rem;
+    width: 160px; 
+    height: 160px; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+}
+
+.logo-item img {
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+.track-left {
+    animation: scrollLeft 25s linear infinite;
+}
+.track-right {
+    animation: scrollRight 25s linear infinite;
+}
+
+@keyframes scrollLeft {
+    0% {
+        transform: translateX(0);
+    }
+    100% {
+        transform: translateX(-50%); 
+    }
+}
+
+@keyframes scrollRight {
+    0% {
+        transform: translateX(-50%);
+    }
+    100% {
+        transform: translateX(0);
+    }
+}
+.marquee-wrapper:hover .marquee-track {
+    animation-play-state: paused;
+}
+
+
+
+
+/* ===============   animation ==================*/
+
+
+
+
+
+
+
+
+
+
+
+/*=============team====================*/
+ 
+.image-team {
+    width: 100%;        
+    max-width: 400px;   
+    height: auto;      
+    border-radius: 10px;
+    object-fit: cover;  
+}
+ 
+
+.team-card {
+    position: relative;
+    overflow: hidden;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    background-color: #111;
+    cursor: pointer;
+   
+}
+
+
+
+.team-img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+    filter: grayscale(100%);
+    transition: filter 0.8s ease-in-out;
+}
+
+.team-card:hover .team-img {
+    filter: grayscale(0%);
+}
+
+.team-info {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 1.5rem;
+    background: linear-gradient(to top, rgba(0,0,0,0.9) 0%, rgba(0,0,0,0.4) 70%, transparent 100%);
+    z-index: 2;
+}
+
+
+.team-name {
+    color: #fff;
+    font-size: 1.3rem;
+    font-weight: bold;
+    margin-bottom: 0.2rem;
+}
+
+.team-role {
+    color:#ffffff4d; 
+    font-size: 0.95rem;
+    font-weight: 600;
+    display: block;
+}
+
+.team-sub {
+    color: #b3b3b3;
+    font-size: 0.85rem;
+    margin-bottom: 0;
+}
+
+
+.side-badge {
+    position: absolute;
+    right: 15px;
+    bottom: 25px;
+    writing-mode: vertical-rl;
+    color: #ffffff4d;
+    font-weight: 800;
+    letter-spacing: 2px;
+    font-size: 0.9rem;
+    z-index: 3;
+    transition: color 0.3s ease;
+}
+
+.team-card:hover .side-badge ,.team-card:hover .team-role{
+    color: var(--olive-color);
+    text-shadow: 0 0 10px var(--olive-color);
+}
+
+
+
+
+/*=============         team           ====================*/
+
+
+
+
+
+
+/*===============  footor================*/
+
+
+.footer-links-list li a{
+    color: #ffffff80;
+    transition: color all .3s;
+    
+}
+
+
+.footer-links-list li a:hover{
+    color: var(--olive-color);
+    
+}
+
